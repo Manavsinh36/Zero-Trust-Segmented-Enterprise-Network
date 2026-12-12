@@ -1,6 +1,5 @@
 # 🛡️ Zero-Trust Segmented Enterprise Network
 
-> **CS5102 Network Security — Capstone Project 1**  
 > A defense-in-depth, Zero-Trust enterprise network combining **Cisco Packet Tracer** core switching/routing with a live **pfSense** next-generation firewall, **Suricata IDS**, **WireGuard VPN**, and a **real-time Syslog Security Dashboard**
 
 ---
